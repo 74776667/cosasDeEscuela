@@ -4,7 +4,7 @@ int main(){
 
 	/*
 	 *
-	 *	Hecho por Jose Manuel Barrios Cruz
+	 *	Hecho por 74
 	 *
 
 	 *
